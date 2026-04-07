@@ -1,0 +1,20 @@
+{
+  "Records": [
+    {
+      "messageId": "msg-0001-single",
+      "receiptHandle": "receipt-handle-single-0001",
+      "body": "{\"order_id\": \"ord-1001\", \"user_id\": \"user_001\", \"product\": \"Mechanical Keyboard\", \"quantity\": 1, \"price\": 129.99}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1743724800000",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1743724800100"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "d41d8cd98f00b204e9800998ecf8427e",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-northeast-2:156041424727:orders-queue",
+      "awsRegion": "ap-northeast-2"
+    }
+  ]
+}

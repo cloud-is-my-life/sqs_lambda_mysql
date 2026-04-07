@@ -1,0 +1,36 @@
+{
+  "Records": [
+    {
+      "messageId": "msg-0005-ok",
+      "receiptHandle": "receipt-handle-0005",
+      "body": "{\"order_id\": \"ord-1005\", \"user_id\": \"user_004\", \"product\": \"Laptop Sleeve\", \"quantity\": 1, \"price\": 25.50}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1743724920000",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1743724920100"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "d41d8cd98f00b204e9800998ecf8427e",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-northeast-2:156041424727:orders-queue",
+      "awsRegion": "ap-northeast-2"
+    },
+    {
+      "messageId": "msg-0006-fail",
+      "receiptHandle": "receipt-handle-0006",
+      "body": "{\"order_id\": \"ord-1005\", \"user_id\": \"user_005\", \"product\": \"Missing Fields Order\"}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1743724920500",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1743724920600"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "d41d8cd98f00b204e9800998ecf8427e",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-northeast-2:156041424727:orders-queue",
+      "awsRegion": "ap-northeast-2"
+    }
+  ]
+}

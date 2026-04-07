@@ -1,0 +1,52 @@
+{
+  "Records": [
+    {
+      "messageId": "msg-0002-batch-a",
+      "receiptHandle": "receipt-handle-batch-0002-a",
+      "body": "{\"order_id\": \"ord-1002\", \"user_id\": \"user_002\", \"product\": \"USB-C Hub\", \"quantity\": 2, \"price\": 45.00}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1743724860000",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1743724860100"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "d41d8cd98f00b204e9800998ecf8427e",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-northeast-2:156041424727:orders-queue",
+      "awsRegion": "ap-northeast-2"
+    },
+    {
+      "messageId": "msg-0003-batch-b",
+      "receiptHandle": "receipt-handle-batch-0003-b",
+      "body": "{\"order_id\": \"ord-1003\", \"user_id\": \"user_003\", \"product\": \"Wireless Mouse\", \"quantity\": 1, \"price\": 39.99}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1743724860500",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1743724860600"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "d41d8cd98f00b204e9800998ecf8427e",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-northeast-2:156041424727:orders-queue",
+      "awsRegion": "ap-northeast-2"
+    },
+    {
+      "messageId": "msg-0004-batch-c",
+      "receiptHandle": "receipt-handle-batch-0004-c",
+      "body": "{\"order_id\": \"ord-1004\", \"user_id\": \"user_001\", \"product\": \"Monitor Stand\", \"quantity\": 1, \"price\": 89.00}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1743724861000",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1743724861100"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "d41d8cd98f00b204e9800998ecf8427e",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:ap-northeast-2:156041424727:orders-queue",
+      "awsRegion": "ap-northeast-2"
+    }
+  ]
+}
